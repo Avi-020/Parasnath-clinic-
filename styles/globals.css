@@ -1,0 +1,20 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Playfair+Display:wght@600;700;800&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body { font-family: 'Inter', sans-serif; background: #fff; color: #111; }
+
+.font-playfair { font-family: 'Playfair Display', serif; }
+
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: #EEF2FF; }
+::-webkit-scrollbar-thumb { background: #D4A017; border-radius: 3px; }
+
+input:focus, textarea:focus, select:focus { outline: none; }
+
+.gold-gradient { background: linear-gradient(135deg, #E8C046 0%, #D4A017 50%, #B8860B 100%); }
+.navy-gradient { background: linear-gradient(135deg, #1E3570 0%, #0A1840 100%); }
+.hero-gradient { background: linear-gradient(135deg, #0A1840 0%, #132460 40%, #1E3570 100%); }
